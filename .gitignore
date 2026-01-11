@@ -1,0 +1,6 @@
+__pycache__/
+*.pth
+*.pkl
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
